@@ -20,6 +20,19 @@ $ sudo apt-get install gcc-arm-none-eabi
 
 MacOS:
 ```
-brew tap ArmMbed/homebrew-formulae
-brew install arm-none-eabi-gcc
+$ brew tap ArmMbed/homebrew-formulae
+$ brew install arm-none-eabi-gcc
 ```
+
+after this, running `make` in a correctly configured STM32CubeMX project should yield a successful build. 
+
+## CubeMX Project Setup
+
+## Building
+cd into your CubeMX project folder.
+I like appending `-j16` to the `make` command in a cube project to speed up the compilation. So, run `make -j16` for a parallelized build. 
+This should generate a .elf, .bin, and a .hex file. Use the .elf file for your debugger. 
+
+# Quick Primer on the CubeMX HAL (hardware abstraction layer)
+## GPIOs (general purpose input output)
+## UART/Serial (universal asynchronous receive/transmit)
