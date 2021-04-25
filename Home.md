@@ -1,1 +1,1 @@
-Please see the sidebar to navigate throughout the different subsystems and modules of the Bronco Racing electronics package and toolchains. 
+Please see the sidebar to navigate throughout the different subsystems and modules of the Bronco Racing electronics package. 
