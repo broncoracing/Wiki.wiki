@@ -7,7 +7,8 @@ Use the STM32CubeMX toolchain when the highest performance of a microcontroller 
 * On Windows, install [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10) in order to have an Ubuntu environment for compilation.
 * On MacOS, ensure you have [Homebrew](https://brew.sh) installed
 
-Install GCC-ARM cross compiler to allow compiling for ARM targets on a non ARM host
+Install GCC-ARM cross compiler to allow compiling for ARM targets on a non ARM host  
+  
 Windows/WSL/Ubuntu:
 
 ```
