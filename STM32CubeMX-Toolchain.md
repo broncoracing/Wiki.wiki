@@ -20,8 +20,6 @@ $ sudo apt-get install gcc-arm-none-eabi
 
 MacOS:
 ```
-$ brew tap PX4/homebrew-px4
-$ brew update
-$ brew install gcc-arm-none-eabi-49
-$ arm-none-eabi-gcc --version
+brew tap ArmMbed/homebrew-formulae
+brew install arm-none-eabi-gcc
 ```
