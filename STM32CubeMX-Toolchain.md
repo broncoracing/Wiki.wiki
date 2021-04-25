@@ -4,7 +4,7 @@ Use the STM32CubeMX toolchain when the highest performance of a microcontroller 
 * [STM32CubeMX](https://www.st.com/en/development-tools/stm32cubemx.html)
 * [Segger Ozone](https://www.segger.com/products/development-tools/ozone-j-link-debugger/) debugger
 * [VSCode](https://code.visualstudio.com) (or any other text editor)
-* On Windows, install [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10) in order to have an Ubuntu environment for compilation.
+* On Windows, install [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10) in order to have an [Ubuntu](https://www.microsoft.com/en-us/p/ubuntu-2004-lts/9n6svws3rx71?rtc=1&activetab=pivot:overviewtab) environment for compilation.
 * On MacOS, ensure you have [Homebrew](https://brew.sh) installed
 
 Install GCC-ARM cross compiler to allow compiling for ARM targets on a non ARM host  
