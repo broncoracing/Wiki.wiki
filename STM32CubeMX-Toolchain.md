@@ -31,7 +31,9 @@ after this, running `make` in a correctly configured STM32CubeMX project should 
 ## Building
 cd into your CubeMX project folder.
 I like appending `-j16` to the `make` command in a cube project to speed up the compilation. So, run `make -j16` for a parallelized build. 
-This should generate a .elf, .bin, and a .hex file. Use the .elf file for your debugger. 
+This should generate a .elf, .bin, and a .hex file. Use the .elf file for your debugger.   
+
+Often times, CubeMX will generate a faulty makefile. If you get `*** missing separator.  Stop.` when you run a build, this is the cause. Go to the line in the makefile pointed to by the error and insert a backslash (\) on the line above. 
 
 # Quick Primer on the CubeMX HAL (hardware abstraction layer)
 ## GPIOs (general purpose input output)
