@@ -29,3 +29,14 @@ Flow:
 
 ## Adding new Data
 To add new data to the telemetry view, use the PCLink G4+ software to add an output frame in the ECU to transmit any sensor data. Then, update the transmitter [list](https://github.com/broncoracing/CanLink-transmitter/blob/734ffe5a4bf1edcd8a4e2a8e2c16392acd29a27a/src/canLink_TX.h#L12) to track the ID. Then, enter the code to parse the CAN frame in the [Python script](https://github.com/broncoracing/TelemetryScripts/blob/18f7c7605a812f867993a87b8890da6684f0898d/CANtoInflux.py#L42) on the Pi. 
+
+### Example: 
+``` Python
+def readFrames():
+    inMsg = canBus.recv()
+
+    if inMsg.arb_id == PE1_ID: # ensure we apply the correct logic for the frame we are looking for
+        rpm = ((inMsg.data[1] << 8) + inMsg.data[0]) # apply shift to combine two bytes for a 16 bit number sent as two single bytes
+        addToData('rpm', rpm) # add to the InfluxDB database, tagging the data as 'rpm'
+    elif # continue to parse all other frames...
+```
