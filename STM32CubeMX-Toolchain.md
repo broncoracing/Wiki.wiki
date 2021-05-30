@@ -9,7 +9,7 @@ Use the STM32CubeMX toolchain when the highest performance of a microcontroller 
 
 Install GCC-ARM cross compiler to allow compiling for ARM targets on a non ARM host  
   
-Windows/WSL/Ubuntu:
+Windows
 
 ```
 > choco install gcc-arm-embedded
