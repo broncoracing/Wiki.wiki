@@ -14,3 +14,15 @@
 6. Select the dashboard you'd like to view, default should be `Track View`
 7. We need to set the view to auto refresh, so on the top right, select the dropdown menu next to the refresh button and select `1` to make the view refresh every second. 
 8. Select the button to the left which selects the time visible in the graphs. For most cases, set it to `Last 5 minutes`.
+
+## Software Logic
+The software is based on a single [Python script](https://github.com/broncoracing/TelemetryScripts/blob/main/CANtoInflux.py) which is stitching together the CANable tool and the InfluxDB database, which is configured in the Grafana GUI as a data source. 
+
+Flow: 
+* CAN message gets transmitted from a device on the car bus
+* [Telemetry transmitter](https://github.com/broncoracing/CanLink-transmitter/blob/main/src/main.cpp) reads the message, and checks if it is on the [list of messages](https://github.com/broncoracing/CanLink-transmitter/blob/734ffe5a4bf1edcd8a4e2a8e2c16392acd29a27a/src/canLink_TX.h#L12) it should relay wirelessly to the base station
+* If it is on the list, the transmitter node will [packetize the message, append a checksum](https://github.com/broncoracing/CanLink-transmitter/blob/734ffe5a4bf1edcd8a4e2a8e2c16392acd29a27a/src/main.cpp#L94), and [transmit it](https://github.com/broncoracing/CanLink-transmitter/blob/734ffe5a4bf1edcd8a4e2a8e2c16392acd29a27a/src/main.cpp#L61) at the programmed interval. 
+* The [receiver node](https://github.com/broncoracing/CanLink-Receiver/blob/main/src/main.cpp#L85) will then receive the message and [deconstruct it](https://github.com/broncoracing/CanLink-Receiver/blob/b6a7169e67bba27494c0c390f737aef6b5f4572e/src/main.cpp#L85) into the raw CAN bus frame data. 
+* The receiver will immediately [send the message](https://github.com/broncoracing/CanLink-Receiver/blob/b6a7169e67bba27494c0c390f737aef6b5f4572e/src/main.cpp#L102) over CAN to the CANable (as it was originally sent on the car)
+* The Python script on the Raspberry Pi connected to the CANable will [parse the messages](https://github.com/broncoracing/TelemetryScripts/blob/18f7c7605a812f867993a87b8890da6684f0898d/CANtoInflux.py#L42), and update the correct [internal variable](https://github.com/broncoracing/TelemetryScripts/blob/18f7c7605a812f867993a87b8890da6684f0898d/CANtoInflux.py#L17). 
+* Upon the elapse of a [timer](https://github.com/broncoracing/TelemetryScripts/blob/18f7c7605a812f867993a87b8890da6684f0898d/CANtoInflux.py#L40), the Pi will [push all of the latest data](https://github.com/broncoracing/TelemetryScripts/blob/18f7c7605a812f867993a87b8890da6684f0898d/CANtoInflux.py#L35) to the InfluxDB database. 
