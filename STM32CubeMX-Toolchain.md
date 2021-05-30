@@ -12,8 +12,8 @@ Install GCC-ARM cross compiler to allow compiling for ARM targets on a non ARM h
 Windows
 
 ```
-> choco install gcc-arm-embedded
-> choco install make
+$ choco install gcc-arm-embedded
+$ choco install make
 ```
 
 MacOS:
