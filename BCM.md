@@ -21,6 +21,7 @@
 In order to meet rules requirements, the BCM handles some of the shutdown safety responsibilities in tandem with the BSPD. The BCM monitors for the following: 
 
 * BCM Firmware
+    * All values are easily changeable in the [main.h](https://github.com/broncoracing/FSAEBCMFirmware/blob/77eaca466b92c17a305122a6884d308a2d09062f/src/main.h#L41) file of the [BCM Firmware](https://github.com/broncoracing/FSAEBCMFirmware)
     * CAN bus down 
     * APPS1 vs APPS2 error out of range (the two sensors are not correctly tracking)
     * TPS1 vs TPS2 error out of range (the two sensors are not correctly tracking)
