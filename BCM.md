@@ -15,3 +15,16 @@
 * ETC power enable
 * Shifting control
 * Neutral switch monitoring
+* All relevant status data is transmitted to CAN
+
+## ETC Logic
+In order to meet rules requirements, the BCM handles some of the shutdown safety responsibilities in tandem with the BSPD. The BCM monitors for the following: 
+
+* BCM Firmware
+    * CAN bus down 
+    * APPS1 vs APPS2 error out of range (the two sensors are not correctly tracking)
+    * TPS1 vs TPS2 error out of range (the two sensors are not correctly tracking)
+    * TPS1 vs APPS1 error out of range. This specifically has a slightly larger threshold due to error in the throttle body PID and physical constraints. 
+* BCM Hardware
+    * Shutdown circuit - provides the trigger power to allow the fuel injectors, fuel pump, spark plugs, and throttle body to power on. Any error or implausibility will cause this rail to go low and shut down the relevant components. 
+    * Logic combination - a physical "AND" gate is used to combine the fault outputs of the BCM microcontroller (STM32) and the BSPD. This means that both the BCM micro AND the BSPD must agree that it is safe to power the vehicle on. Only then will the shutdown circuit allow the `ETC SAFE` 14V rail to be active. 
