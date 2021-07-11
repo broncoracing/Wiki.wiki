@@ -53,6 +53,7 @@ void upShift() {
   }
 }
 ```
+Normally you would want to disable any debug prints like the `UpShift successful` message here but I was lazy apparently. Printf/Serial.println are very taxing on an MCU as it usually involves an ASCII table lookup (not this time) for every character. In this case we also have the added latency of Arduino's blocking UART implementation. This means that the println() function call will block code execution until the entire message is transmitted on the UART lines. The solution to this is DMA but we are talking Arduino here so that's not really possible. 
 
 ### Software Debouncing
 We need to be very wary of noise and button bounce. So, in addition to the hardware debouncing measures, we do a very dumb software debounce with the checkPin function. This function checks the pin 20 times, one millisecond apart each time. If at any time the pin state changes from asserted to not asserted, the action is cancelled. If a spike of high frequency noise for example drives the upshift pin high for 2ms, it will not actually trigger an upshift. 
