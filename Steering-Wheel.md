@@ -73,7 +73,7 @@ bool checkPin(int pin, int activeState) {
 }
 ```
 
-In this specific application this implementation of a low pass is fine. In reality, it is complete garbage due to the use of the delay() function. Any time we see even a small spike, we just waste milliseconds when we could be processing incoming CAN messages or reacting to real button presses. If you aren't writing this code in a rush, you should use the mills() function and build a non blocking alternative. 
+In this specific application this implementation of a low pass is fine. **In reality, it is _complete_ garbage** due to the use of the delay() function. Any time we see even a small spike, we just waste milliseconds when we could be processing incoming CAN messages or reacting to real button presses. If you aren't writing this code in a rush, you should use the mills() function and build a non blocking alternative. 
 
 ### Interrupts
 This is a good opportunity to talk about the basic implementation of an ISR, or an Interrupt Service Routine. On an embedded system, we generally want our ISRs to be very minimal and non blocking. For this specific project, we are interrupting on a button press, but are only setting a boolean flag in the ISR instead of actually performing an action. Here's the flow for the upshift pin. This isn't going to explain how to setup the whole ISR from hardware to software, but is a general explanation of how to build a lean ISR for Arduino/MBed/CubeMX/any other framework.    
