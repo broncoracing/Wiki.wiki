@@ -34,16 +34,16 @@ Compile the critical parts of your schematic, PCB layout, and code into a 30 min
 ```
 README.md
 Hardware/
-├── Altium
+├── Altium/
 ├── PDFs/
 │   └── Schematic prints
-├── Gerbers
+├── Gerbers/
 └── Documentation/
     └── Significant component datasheets
 Firmware/
 ├── Project files
 ├── Output Binary/ELF
-└── Documentation
+└── Documentation/
 ```
 
 The best one will be manufactured and used on the future cars. 
