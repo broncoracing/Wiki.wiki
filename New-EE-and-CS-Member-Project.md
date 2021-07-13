@@ -1,4 +1,4 @@
-## A2C / C2A I/O Expander
+## A2C / C2A IO Expander
 I've designed this project to help get new EE/CS members up to speed on the FSAE electronics system. I would encourage all EE and CS members to work on all parts of this project, as it is critical for hardware people to understand software, and software people to understand hardware. Unfortunately, we will probably not have the budget to actually build these things but we will perform in depth design reviews on the project organization, hardware design, and software design. You and your team of 2-3 people (don't go larger than this, it's realistically a 1 person project). 
 
 ## The Project
