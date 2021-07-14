@@ -1,5 +1,5 @@
 ## A2C / C2A IO Expander
-I've designed this project to help get new EE/CS members up to speed on the FSAE electronics system. I would encourage all EE and CS members to work on all parts of this project, as it is critical for hardware people to understand software, and software people to understand hardware. Unfortunately, we will probably not have the budget to actually build these things but we will perform in depth design reviews on the project organization, hardware design, and software design. You and your team of 2-3 people (don't go larger than this, it's realistically a 1 person project). 
+I've designed this project to help get new EE/CS members up to speed on the FSAE electronics system. I would encourage all new EE and CS members to work on all parts of this project, as it is critical for hardware people to understand software, and software people to understand hardware. Unfortunately, we will probably not have the budget to actually build these things but we will perform in depth design reviews on the project organization, hardware design, and software design. You and your team of 2-3 people (don't go larger than this, it's realistically a 1 person project). 
 
 ## The Project
 Your job is to make a combo A2C C2A board. This will perform analog to CAN functionality, as well as CAN to analog functionality. Let's make it 4 channels. 2 C2A, and 2 A2C. The idea is that the board will be given a specific CAN ID, and parse out the first two bytes of the frame and write that analog value to the output pin. For simplicity, let's say that the first byte and second byte map to outputs 0 and 1. Also, let's just use a single byte/8 bit resolution and map 0-255 from 0-5v on the outputs. For example, if the CAN frame has a value of 100 in byte 0, we will write a value of (100/256)*5.0 = 1.95V to the output.  Keep in mind we will be using a 3.3v microcontroller so you'll need to find a snazzy way to amplify the output (op amp?).      
@@ -29,7 +29,7 @@ The firmware should:
 ---
 If this sounds daunting, don't worry. This is the part where you realize that WMU's education is absolute garbage. This project will involve a ton of reading of data sheets, YouTube videos, and Googling. I would encourage groups to discuss designs and work together on some general idea for each of the above goals. We also have tons of available designs that are capable of doing most of the above items, but none that do all of them. This project should take no more than a couple of weekends if you use your resources well. I'd suggest about 6 weeks to allow for some extra time, but the lead will give you a due date.     
 
-Compile the critical parts of your schematic, PCB layout, and code into a 30 minute powerpoint presentation, and provide PDFs of the schematic for review. All parts of the project should be stored in a GitHub repo with this format: 
+Compile the critical parts of your schematic, PCB layout, and code into a 30 minute presentation, and provide PDFs of the schematic for review. All parts of the project should be stored in a GitHub repo with this format: 
 
 ```
 README.md
