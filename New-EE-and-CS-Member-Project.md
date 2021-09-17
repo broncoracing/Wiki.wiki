@@ -35,16 +35,12 @@ Compile the critical parts of your schematic, PCB layout, and code into a 30 min
 README.md
 Hardware/
 ├── Altium/
-├── PDFs/
-│   └── Schematic prints
-├── Gerbers/
-└── Documentation/
-    └── Significant component datasheets
+└── Gerbers/
 Firmware/
-├── Project files
-├── Output Binary/ELF
-└── Documentation/
+├── src/
+└── lib/
 ```
+Documentation for the firmware, data sheets for significant components, and PDFs of schematics should be included in the repository wiki.
 
 The best one will be manufactured and used on the future cars. 
 
