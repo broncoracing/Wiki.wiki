@@ -22,7 +22,7 @@ Firmware should be written in Mbed Studio, or if you wanna get fancy, use the Cu
 The firmware should: 
 - Boot up with the inputs and outputs in a safe state
 - Verify that the input voltage is as expected (12 - 14v) 
-- Respond to CAN messages in an interrupt based manner (take a look [[here |(Steering-Wheel]] for some explanation)
+- Respond to CAN messages in an interrupt based manner (take a look [[here |Steering-Wheel]] for some explanation)
 - Set the output (C2A) based on an input CAN frame format of your choosing 
 - Report back the status of the input (A2C) pins over CAN every 1 millisecond, using a timer interrupt. 
 
