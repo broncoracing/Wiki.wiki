@@ -1,7 +1,7 @@
 ## Microcontrollers
 | Part Number | Datasheet | Order Page |
 |:------------|:----------|:-----------|
-|PN           |[Link](url)|[Link](url) |
+|STM32F412CGU6|[Link](https://www.st.com/content/ccc/resource/technical/document/datasheet/15/90/07/b3/8c/10/4e/95/DM00213872.pdf/files/DM00213872.pdf/jcr:content/translations/en.DM00213872.pdf)|[Digikey](https://www.digikey.com/en/products/detail/stmicroelectronics/STM32F412CGU6/6207468) |
 
 ## Voltage Regulators
 | Part Number | Datasheet | Order Page |
