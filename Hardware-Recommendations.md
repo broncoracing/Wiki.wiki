@@ -1,3 +1,6 @@
+### See [[Shared-Parts]] for current shared parts list.
+
+
 Over the years I've found that there are a few parts that are very reliable and flexible for use in our cars. Here's a list of ones that I like and why. 
 
 ## ST Microelectronics [STM32L432KC](https://www.digikey.com/en/products/detail/stmicroelectronics/STM32L432KCU6/6132749) Microcontroller 
