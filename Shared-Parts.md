@@ -11,7 +11,7 @@
 ## Smart MOSFETS
 | Part Number | Datasheet | Order Page |
 |:------------|:----------|:-----------|
-|PN.          |[Link](url)|[Link](url) |
+|BTS700121ESPXUMA1|[Link](https://www.mouser.com/datasheet/2/196/Infineon_BTS70012_1ESP_DataSheet_v01_10_EN-1929630.pdf)|[Arrow](https://www.arrow.com/en/products/bts700121espxuma1/infineon-technologies-ag) |
 
 ## CAN Transceiver
 | Part Number | Datasheet | Order Page |
