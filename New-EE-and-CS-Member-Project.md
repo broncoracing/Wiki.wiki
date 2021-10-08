@@ -17,7 +17,7 @@ Some suggestions:
 Your board should make use of the microcontroller and CAN transceiver listed on the above page, and you will be spending a lot of time looking at the Datasheet to determine how to best set up your board. Make sure that your design is able to be debugged over SWD, as that is how we program and debug our devices. 
 
 ## Firmware
-Firmware should be written in Mbed Studio, or if you wanna get fancy, use the CubeMX HAL to write the code in C at a lower level. Take a look at all of the wiki documents, and remember to use CubeMX to set up your pinouts, even if you will be writing in Mbed.     
+Firmware should be written using your editor of choice. We recommend CLion, as it integrates some useful debugging features for embedded projects. Use CubeMX to set up the project, regardless of your editor. More instructions on that [[here|STM32CubeMX-Toolchain]]
 
 The firmware should: 
 - Boot up with the inputs and outputs in a safe state
