@@ -4,3 +4,12 @@ A couple of useful links:
 - [[Shared Parts]]
 - [[Helpful Resources]]
 - [[Software Toolchain]]
+- [[CAN (WIP)]]
+
+### Core Components:
+- [[Steering Wheel]]
+- [[BCM]]
+- [[BSPD]]
+- [[Brake Light Active Aero]]
+- [[Telemetry System]]
+- [[Harness]]
