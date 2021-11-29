@@ -3,7 +3,7 @@ Use the STM32CubeMX toolchain when the highest performance of a microcontroller 
 ## Software Requirements
 * [STM32CubeMX](https://www.st.com/en/development-tools/stm32cubemx.html)
 * [Segger Ozone](https://www.segger.com/products/development-tools/ozone-j-link-debugger/) debugger
-* [VSCode](https://code.visualstudio.com) (or any other text editor)
+* [Jetbrains CLion](https://www.jetbrains.com/clion/) (Recommended for Jlink integration, you can use any text editor though)
 * On Windows, install [Chocolatey](https://chocolatey.org/install) for compilation.
 * On MacOS, ensure you have [Homebrew](https://brew.sh) installed
 
@@ -12,8 +12,8 @@ Install GCC-ARM cross compiler to allow compiling for ARM targets on a non ARM h
 Windows
 
 ```
-$ choco install gcc-arm-embedded
-$ choco install make
+> choco install gcc-arm-embedded
+> choco install make
 ```
 
 MacOS:
@@ -22,9 +22,15 @@ $ brew tap ArmMbed/homebrew-formulae
 $ brew install arm-none-eabi-gcc
 ```
 
+Linux:
+
+Should be in your repos on most distros, if you're using linux I assume you can install software
+
 after this, running `make` in a correctly configured STM32CubeMX project should yield a successful build. 
 
 ## CubeMX Project Setup
+
+## CLion build/debug Setup
 
 ## Building
 cd into your CubeMX project folder.
