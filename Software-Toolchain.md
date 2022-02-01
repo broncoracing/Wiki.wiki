@@ -1,3 +1,21 @@
+## mbed toolchain
+
+
+### Environment setup
+You will need to configure your dependencies before being able to do any development for the STM32 devices we use.
+
+TODO
+- docker
+    - docker compose
+- venv
+- gcc_arm
+- clion
+- debug config
+
+
+
+## CubeMX toolchain
+
 Use the STM32CubeMX toolchain when the highest performance of a microcontroller is required. Includes easy to use DMA functions for all peripherals as well as far less overhead than Mbed. The graphical pin editing tool should be used during the design of any PCB with an STM32 on it (even if it is destined to use Mbed). 
 
 ## Software Requirements
