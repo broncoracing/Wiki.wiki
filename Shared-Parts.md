@@ -32,3 +32,5 @@
 |:---|:------------|:----------|:-----------|
 |Header|JST B04B-XASK |[Link](https://www.jst-mfg.com/product/pdf/eng/eXA1.pdf)|[Digikey](https://www.digikey.com/en/products/detail/jst-sales-america-inc/B04B-XASK-1-LF-SN/1634735)|
 |Connector|JST XARP-04V |[Link](https://www.jst-mfg.com/product/pdf/eng/eXA1.pdf)|[Future Electronics](https://www.futureelectronics.com/p/interconnect--pin-and-socket-connectors--socket-plug-wire-mount/xarp-04v-jst-9065095)|
+|Crimp|JST SXA-01T-P0.6 |[Link](https://www.jst-mfg.com/product/pdf/eng/eXA1.pdf)|[Digikey](https://www.digikey.com/en/products/detail/jst-sales-america-inc/SXA-01T-P0-6/1300286)|
+|Pre-crimped wire| ||[Digikey](https://www.digikey.com/en/products/detail/jst-sales-america-inc/ASXASXA22K305/6009471)|
