@@ -26,3 +26,9 @@
 | Part Number | Datasheet | Order Page |
 |:------------|:----------|:-----------|
 |SN65HVD230DR |[Link](https://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=https%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Fsn65hvd230)|[Digikey](https://www.digikey.com/en/products/detail/texas-instruments/SN65HVD230DR/404367)|
+
+## Testing header
+|| Part Number | Datasheet | Order Page |
+|:---|:------------|:----------|:-----------|
+|Header|JST B04B-XASK |[Link](https://www.jst-mfg.com/product/pdf/eng/eXA1.pdf)|[Digikey](https://www.digikey.com/en/products/detail/jst-sales-america-inc/B04B-XASK-1-LF-SN/1634735)|
+|Connector|JST XARP-04V |[Link](https://www.jst-mfg.com/product/pdf/eng/eXA1.pdf)|[Future Electronics](https://www.futureelectronics.com/p/interconnect--pin-and-socket-connectors--socket-plug-wire-mount/xarp-04v-jst-9065095)|
