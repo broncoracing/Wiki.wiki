@@ -13,7 +13,7 @@
 ## Smart MOSFETS
 | Part Number | Datasheet | Order Page |
 |:------------|:----------|:-----------|
-|VND7050AJTR (2 channel)|[Link](https://www.st.com/content/ccc/resource/technical/document/datasheet/a0/21/4a/f8/4f/ed/47/8e/DM00157089.pdf/files/DM00157089.pdf/jcr:content/translations/en.DM00157089.pdf)|[Digikey](https://www.digikey.com/en/products/detail/stmicroelectronics/VND7050AJTR/5322022)|
+| BTS7004-1EPP (smaller, cheaper, in-stock-er version of what we used last year) | | |
 |BTS700121ESPXUMA1 (From BR22 BCM, out of stock now)|[Link](https://www.mouser.com/datasheet/2/196/Infineon_BTS70012_1ESP_DataSheet_v01_10_EN-1929630.pdf)|[Arrow](https://www.arrow.com/en/products/bts700121espxuma1/infineon-technologies-ag) |
 
 ## Non-smart MOSFETS
