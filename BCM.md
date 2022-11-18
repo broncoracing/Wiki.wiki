@@ -1,9 +1,39 @@
+# Rev 5 (2023)
 ## Hardware
-* STM32L4232KC Dev board soldered on PCB
+* STM32F103C8T6 MCU directly on PCB
+* 12 output channels
+  * 6  with low side N-MOSFETs and fuses (Si4162DY or equivalent mosfets)
+    * Low-side channels are capable of fast PWM
+  * 6 with smart high-side switch ICs (BTS7004-1EPP)
+    * Built-in overcurrent/temperature/short circuit protection
+    * Current sensing capabilities
+  * Limited by PCB trace width/thickness to ~7A RMS on a single channel, ~20A RMS total for each bank of six channels
+* TE waterproof enclosure
+* ETC shutdown circuit no longer interacts with BCM (But the BCM could drive a relay in the shutdown circuit if needed)
+* Three digital I/O pins (For UART output, digital switch/sensor inputs, etc.)
+
+## Module Responsibilities
+* High-power I/O expansion for Link ECU (IC only)
+  * Cooling
+  * Shifting
+  * Brake light
+* Primary vehicle controller (EV only)
+  * APPS sensor checks (EV only)
+  * Cooling control
+  * Brake light
+  * Controlling inverter over CAN
+
+## Software
+* TODO
+
+# Revision 1.3 / Rev 4 (2021/22 BCM)
+## Hardware
+* (2021) STM32L4232KC Dev board soldered on PCB
+* (2022) STM32F412CG MCU directly on PCB
 * PCB with MOSFET drivers and fusing for each output stage
 * TE enclosure with waterproofing
 * ETC shutdown circuit with AND gate for ensuring both the STM32 and the BSPD agree that the car is safe to enable. 
-* Power stage for PID fuel control (controlled externally by link ECU.
+* Power stage for PID fuel control (controlled externally by link ECU).
 
 ## Software
 * Mbed framework with PlatformIO with RTOS enabled
