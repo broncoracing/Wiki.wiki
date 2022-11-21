@@ -49,3 +49,8 @@
 |3.3V IO TVS (2CH) | SP0502BAHT |[Link](https://www.littelfuse.com/~/media/electronics/datasheets/tvs_diode_arrays/littelfuse_tvs_diode_array_sp05_datasheet.pdf.pdf)|[digikey](https://www.digikey.com/en/products/detail/littelfuse-inc/SP0502BAHTG/1154307) |
 |Power input TVS | SMAJ15CA |[Link](https://www.littelfuse.com/~/media/electronics/datasheets/tvs_diodes/littelfuse_tvs_diode_smaj_datasheet.pdf.pdf)|[digikey](https://www.digikey.com/en/products/detail/littelfuse-inc/SMAJ15CA/762277) |
 |type | PN |[Link](url)|[Link](url) |
+
+## Optocouplers/Opto-isolators
+|| Part Number | Datasheet | Order Page |
+|:---|:------------|:----------|:-----------|
+|type | PN |[Link](url)|[Link](url) |
