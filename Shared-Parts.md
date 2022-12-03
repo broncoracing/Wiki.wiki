@@ -10,9 +10,9 @@
 | Isolated 9-18V to 12V, 15W|VRB1212YMD-15WR3  |[Link](https://www.mornsun-power.com/html/pdf/VRB1205YMD-6WR3.html)|[Digikey](https://www.digikey.com/en/products/detail/mornsun-america-llc/VRB1212YMD-15WR3/16719363?s=N4IgTCBcDaIGoCUBCBGMaCaBZAIiAugL5A) |
 | Isolated 9-18V to 5V, 6W  |VRB1205YMD-6WR3  |[Link](https://www.mornsun-power.com/html/pdf/VRB1205YMD-6WR3.html)|[Digikey](https://www.digikey.com/en/products/detail/mornsun-america-llc/VRB1205YMD-6WR3/16719391) |
 | Switching 12V to 5V       |ADP2303ARDZ-5.0  |[Link](https://www.analog.com/media/en/technical-documentation/data-sheets/ADP2302_2303.pdf)|[Digikey](https://www.digikey.com/en/products/detail/rochester-electronics-llc/ADP2303ARDZ-5-0/13429285) |
-| Linear 3.3V               |1117-3.3 (Any manufacturer) |[Link](https://www.st.com/content/ccc/resource/technical/document/datasheet/a5/c3/3f/c9/2b/15/40/49/CD00002116.pdf/files/CD00002116.pdf/jcr:content/translations/en.CD00002116.pdf)|[Digikey](https://www.digikey.com/en/products/detail/stmicroelectronics/LD1117AS33TR/585752) |
-| Linear 5V                 |1117-5 (Any manufacturer)   |[Link](https://www.st.com/content/ccc/resource/technical/document/datasheet/a5/c3/3f/c9/2b/15/40/49/CD00002116.pdf/files/CD00002116.pdf/jcr:content/translations/en.CD00002116.pdf)|[Digikey](https://www.digikey.com/en/products/detail/stmicroelectronics/LD1117S50TR/1038360) |
-| Linear 5V (Alternative)   |7805 (Any manufacturer)     |[Link](https://www.onsemi.com/pdf/datasheet/mc7800-d.pdf)|[Digikey](https://www.digikey.com/en/products/detail/onsemi/MC7805CDTRKG/921037) |
+| Linear 5v to 3.3V (sketchy)  |1117-3.3 (Any manufacturer) |[Link](https://www.st.com/content/ccc/resource/technical/document/datasheet/a5/c3/3f/c9/2b/15/40/49/CD00002116.pdf/files/CD00002116.pdf/jcr:content/translations/en.CD00002116.pdf)|[Digikey](https://www.digikey.com/en/products/detail/stmicroelectronics/LD1117AS33TR/585752) |
+| Linear 5V (sketchy)  |1117-5 (Any manufacturer)   |[Link](https://www.st.com/content/ccc/resource/technical/document/datasheet/a5/c3/3f/c9/2b/15/40/49/CD00002116.pdf/files/CD00002116.pdf/jcr:content/translations/en.CD00002116.pdf)|[Digikey](https://www.digikey.com/en/products/detail/stmicroelectronics/LD1117S50TR/1038360) |
+| Linear 5V (better)   |7805 (Any manufacturer)     |[Link](https://www.onsemi.com/pdf/datasheet/mc7800-d.pdf)|[Digikey](https://www.digikey.com/en/products/detail/onsemi/MC7805CDTRKG/921037) |
 
 
 ## Smart MOSFETS
