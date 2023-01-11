@@ -16,6 +16,7 @@
 # PCB/Layout
 * Layer stackup - Signal, gnd, power, signal
 * Run DRC, check for violations
+* Check routing of key signals
 * Check for traces under sensitive or noisy components.
 * Look for traces/pads that can be susceptible to solder bridging.
   * if two adjacent pins are connected, make the trace go out and back rather than
