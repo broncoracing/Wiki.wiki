@@ -40,6 +40,12 @@
 |Crimp|JST SXA-01T-P0.6 |[Link](https://www.jst-mfg.com/product/pdf/eng/eXA1.pdf)|[Digikey](https://www.digikey.com/en/products/detail/jst-sales-america-inc/SXA-01T-P0-6/1300286)|
 |Pre-crimped wire| ||[Digikey](https://www.digikey.com/en/products/detail/jst-sales-america-inc/ASXASXA22K305/6009471)|
 
+Pinout:
+1. 12-14V
+2. GND
+3. CAN+
+4. CAN-
+
 ## Diodes
 || Part Number | Datasheet | Order Page |
 |:---|:------------|:----------|:-----------|
