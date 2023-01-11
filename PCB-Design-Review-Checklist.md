@@ -28,6 +28,8 @@
 * ESD protection near connectors
 * Differential pairs (e.g. CAN) lengths matched
 * Board outline is appropriately sized/shaped
+* Proper mounting holes + clearance around holes
+* Mounting holes isolated or grounded?
 * Silkscreen labels for connectors/test points
 * Author/board name/revision/date (month only is fine) on silkscreen
 * Meme
