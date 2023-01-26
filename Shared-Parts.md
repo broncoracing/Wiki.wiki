@@ -48,6 +48,9 @@ Pinout:
 3. CAN+
 4. CAN-
 
+## 12-Pin M12 connector
+https://www.te.com/usa-en/product-T4142012121-000.html
+
 ## Diodes
 || Part Number | Datasheet | Order Page |
 |:---|:------------|:----------|:-----------|
