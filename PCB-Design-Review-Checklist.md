@@ -4,6 +4,7 @@
 * Check parts being used - are they in [Shared Parts](https://github.com/broncoracing/Wiki/wiki/Shared-Parts)?
   * If not, could they be replaced by one of the shared parts?
 * Voltage regulators - check decoupling capacitors or other passives (Check part datasheets).
+* Decoupling capacitor (100nF/0.1uF or other value recommended by datasheet) on digital ICs
 * If the board has a microcontroller, make sure the programming header is included and accessible
 * If using CAN, include the 4 pin CAN/power header from [Shared Parts](https://github.com/broncoracing/Wiki/wiki/Shared-Parts)
 * Reverse voltage protection?
@@ -25,6 +26,8 @@
 * Where possible, use power/ground planes.
   * Ground planes necessary under high speed traces
   * Stitching vias for planes on multiple layers
+* Make sure part footprints match datasheet
+  * Especially non-standard footprints
 * ESD protection near connectors
 * Differential pairs (e.g. CAN) lengths matched
 * Board outline is appropriately sized/shaped
@@ -34,3 +37,8 @@
 * Author/board name/revision/date (month only is fine) on silkscreen
 * Meme
 
+# Part selection
+* Are parts available?
+  * Are there many in stock or equivalent parts available?
+  * Particularly for parts that are likely to fail or need replacement
+* Footprint sizes - don't make us hand-assemble too many 0402s!
