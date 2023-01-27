@@ -7,9 +7,8 @@ Please see the sidebar to navigate throughout the different subsystems and modul
 - [[CAN (WIP)]]
 
 ### Core Components:
-- [[Steering Wheel]]
+- [[Dashboard]]
 - [[BCM]]
 - [[BSPD]]
-- [[Brake Light Active Aero]]
 - [[Telemetry System]]
 - [[Harness]]
