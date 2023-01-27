@@ -1,18 +1,6 @@
-## mbed toolchain
-
-
-### Environment setup
-You will need to configure your dependencies before being able to do any development for the STM32 devices we use.
-
-TODO
-- docker
-    - docker compose
-- venv
-- gcc_arm
-- clion
-- debug config
-
-
+TODO:
+- CubeMX project setup for bootloader
+- Bootloader flasher installation/usage
 
 ## CubeMX toolchain
 
@@ -20,10 +8,9 @@ Use the STM32CubeMX toolchain when the highest performance of a microcontroller 
 
 ## Software Requirements
 * [STM32CubeMX](https://www.st.com/en/development-tools/stm32cubemx.html)
-* [Segger Ozone](https://www.segger.com/products/development-tools/ozone-j-link-debugger/) debugger
-* [Jetbrains CLion](https://www.jetbrains.com/clion/) (Recommended for Jlink integration, you can use any text editor though)
-* On Windows, install [Chocolatey](https://chocolatey.org/install) for compilation.
-* On MacOS, ensure you have [Homebrew](https://brew.sh) installed
+* [VSCode](https://code.visualstudio.com/) (Recommended for build/debugger integration, you can use any text editor though)
+* [STM32 Plugin](https://marketplace.visualstudio.com/items?itemName=bmd.stm32-for-vscode) + the required dependencies
+
 
 Install GCC-ARM cross compiler to allow compiling for ARM targets on a non ARM host  
   
@@ -48,14 +35,6 @@ after this, running `make` in a correctly configured STM32CubeMX project should 
 
 ## CubeMX Project Setup
 
-## CLion build/debug Setup
-
-## Building
-cd into your CubeMX project folder.
-I like appending `-j16` to the `make` command in a cube project to speed up the compilation. So, run `make -j16` for a parallelized build. 
-This should generate a .elf, .bin, and a .hex file. Use the .elf file for your debugger.   
-
-Often times, CubeMX will generate a faulty makefile. If you get `*** missing separator.  Stop.` when you run a build, this is the cause. Go to the line in the makefile pointed to by the error and insert a backslash (\) on the line above. 
 
 # Quick Primer on the CubeMX HAL (hardware abstraction layer)
 ## GPIOs (general purpose input output)
