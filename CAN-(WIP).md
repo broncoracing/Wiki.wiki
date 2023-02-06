@@ -2,7 +2,7 @@
 
 2023 CAN Baud rate: 500kHz
 
-How will we handle CAN frames?
+How will we handle CAN IDs/frame formats?
 Header file?
   * Simpler
   * Harder to import into python script for visualization
