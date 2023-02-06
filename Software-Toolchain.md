@@ -1,6 +1,3 @@
-TODO:
-- CubeMX project setup for bootloader
-- Bootloader flasher installation/usage
 
 ## CubeMX toolchain
 
@@ -179,6 +176,43 @@ void can_irq(CAN_HandleTypeDef *pcan) {
 ## UART/Serial (universal asynchronous receive/transmit)
 ```c
 // Todo
+```
+
+## Bootloader/Flasher setup
+We use a CAN bootloader to flash firmware onto boards without having to hook up a debugging probe.
+### Flashing the bootloader:
+* Download/clone https://github.com/broncoracing/CAN_Bootloader/
+* You can now build/flash the project to a microcontroller the same way as any other firmware/
+
+### Using the bootloader
+* The flasher script for the bootloader is in the `can_flash` directory.
+* You will need python 3 installed
+* Install the dependencies for the flasher script: `pip install -r requirements.txt`
+* Run the flasher script to change board IDs/flash firmware:
+```
+commands:
+  {flash,change_id,list}
+    flash               Flash a board
+    change_id           Change the ID of a board
+    list                List connected boards
+
+usage: can_flash.py flash [-h] -b BOARD [filepath]
+
+positional arguments:
+  filepath              Path to the .bin file to be flashed
+
+options:
+  -h, --help            show this help message and exit
+  -b BOARD, --board BOARD
+                        Integer input for board ID
+
+usage: can_flash.py change_id [-h] -b BOARD -i ID
+
+options:
+  -h, --help            show this help message and exit
+  -b BOARD, --board BOARD
+                        Integer input for board ID
+  -i ID, --id ID        new ID for the board
 ```
 
 ## Legacy Toolchain
