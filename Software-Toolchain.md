@@ -15,6 +15,7 @@ Use the STM32CubeMX toolchain when the highest performance of a microcontroller 
 * Make sure you're using FW Version 1.8.3, because 1.8.4 breaks CAN initialization.
 ![image](https://user-images.githubusercontent.com/16071058/217002881-207abdf3-375a-4dc2-b28f-f1bb39b22a72.png)
 * If you're doing anything complicated, use the "Generate a pair of .c/.h files per peripheral" option in CubeMX, and don't put your code all in `main.c`.
+* Click "Generate Code" when you're done making changes in CubeMX.
 
 # Quick Primer on the CubeMX HAL (hardware abstraction layer)
 ## Variable types
