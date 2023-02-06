@@ -1,4 +1,7 @@
 ### Overview:
+
+2023 CAN Baud rate: 500kHz
+
 How will we handle CAN frames?
 Header file?
   * Simpler
