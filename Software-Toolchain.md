@@ -11,35 +11,27 @@ Use the STM32CubeMX toolchain when the highest performance of a microcontroller 
 * [VSCode](https://code.visualstudio.com/) (Recommended for build/debugger integration, you can use any text editor though)
 * [STM32 Plugin](https://marketplace.visualstudio.com/items?itemName=bmd.stm32-for-vscode) + the required dependencies
 
-
-Install GCC-ARM cross compiler to allow compiling for ARM targets on a non ARM host  
-  
-Windows
-
-```
-> choco install gcc-arm-embedded
-> choco install make
-```
-
-MacOS:
-```
-$ brew tap ArmMbed/homebrew-formulae
-$ brew install arm-none-eabi-gcc
-```
-
-Linux:
-
-Should be in your repos on most distros, if you're using linux I assume you can install software
-
-after this, running `make` in a correctly configured STM32CubeMX project should yield a successful build. 
-
 ## CubeMX Project Setup
-
+* Create a new project from the firmware template: https://github.com/broncoracing/firmware-template
+* Open `firmware.ioc` in CubeMX
+* Set up I/O Pins appropriately. You shouldn't have to touch CAN as it should already be set up.
+* 
 
 # Quick Primer on the CubeMX HAL (hardware abstraction layer)
 ## GPIOs (general purpose input output)
-## UART/Serial (universal asynchronous receive/transmit)
+```c
+// Read a pin
+GPIO_PinState state = HAL_GPIO_ReadPin(PIN_GPIO_Port, PIN_Pin);
+if(state == GPIO_PIN_SET) { // Pin value was high/true
+  ...
 
+//Write a pin
+HAL_GPIO_WritePin(PIN_GPIO_Port, PIN_Pin, GPIO_PIN_RESET); // Set to low/false
+```
+## UART/Serial (universal asynchronous receive/transmit)
+```c
+// Todo
+```
 
 ## Legacy Toolchain
 * [VSCode](https://code.visualstudio.com) text editor
