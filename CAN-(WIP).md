@@ -5,9 +5,9 @@ Header file?
   * Harder to import into python script for visualization
     * We have a CAN ID parser from 2022 dash
     * Could do some sketchy quine wizardry?
-DBC converted to header?
-  * Supports lots of fancy scaling stuff
-  * Does the ECU support dbc files?
+  *DBC converted to header?
+    * Supports lots of fancy scaling stuff
+    * Does the ECU support dbc files?
 
 
 
