@@ -1,5 +1,18 @@
 ### Overview:
+How will we handle CAN frames?
+Header file?
+  * Simpler
+  * Harder to import into python script for visualization
+    * We have a CAN ID parser from 2022 dash
+    * Could do some sketchy quine wizardry?
+DBC converted to header?
+  * Supports lots of fancy scaling stuff
+  * Does the ECU support dbc files?
 
+
+
+
+### Old CAN IDs:
 CAN Baud rate: 250kHz
 
 ones and zeros talking to each other
