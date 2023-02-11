@@ -64,4 +64,4 @@ https://www.te.com/usa-en/product-T4142012121-000.html
 ## Optocouplers/Opto-isolators
 || Part Number | Datasheet | Order Page |
 |:---|:------------|:----------|:-----------|
-|type | PN |[Link](url)|[Link](url) |
+|type | LTV-817S |[Link](url)|[Link](url) |
