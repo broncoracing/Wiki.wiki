@@ -18,6 +18,7 @@ Use the STM32CubeMX toolchain when the highest performance of a microcontroller 
 * Click "Generate Code" when you're done making changes in CubeMX.
 
 # Quick Primer on the CubeMX HAL (hardware abstraction layer)
+Reference manual: https://www.st.com/resource/en/user_manual/dm00154093-description-of-stm32f1-hal-and-lowlayer-drivers-stmicroelectronics.pdf
 ## Variable types
 ```c
 // Unsigned
