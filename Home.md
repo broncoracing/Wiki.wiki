@@ -5,7 +5,7 @@ Please see the sidebar to navigate throughout the different subsystems and modul
 - [[Helpful Resources]]
 - [[Software Toolchain]]
 - [[CAN (WIP)]]
-
+- [[Wiring Harness]]
 ### Core Components:
 - [[Dashboard]]
 - [[BCM]]
