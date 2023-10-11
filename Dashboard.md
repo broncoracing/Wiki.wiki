@@ -14,10 +14,9 @@ Replaces the [[Steering Wheel (Old)]]
 * 3d printed diffuser over top of LEDs
 
 ## Firmware
-* Needs to update 8 strips of WS2812s at once.
-  * Should be able to do a tight loop and bit-bang all 8 strips out at once in a few microseconds
-  * If all 8 at once is not doable, two sets of 4 should be
-  * This is critical to do fast, because interrupts will be disabled for tight timing when LEDs are updated.
-* Reads buttons & analog inputs and outputs to CAN
-* Dim LEDs a lot - all LEDs at full blast would draw over 20W!
-  * Do we need to dither them?
+* Needs to update 8 strips of WS2812s.
+  * This is done by generating an array of values and DMA'ing them into the BSRR of the GPIO port.
+  * Since strips are on two separate ports, it is hard to do them all at once. So it is done in two groups of 4.
+* LEDs are bright - all LEDs at full blast draws over 20W!
+  * Haha artificial sun go brrr
+* For performance, we overclocked the MCU to 128MHz (from default of 72MHz). This should be fine for stability, it just increases power consumption (not like that matters with 25W of LEDs)
