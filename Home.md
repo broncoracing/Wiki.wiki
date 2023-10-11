@@ -10,5 +10,6 @@ Please see the sidebar to navigate throughout the different subsystems and modul
 - [[Dashboard]]
 - [[BCM]]
 - [[BSPD]]
+- [[VCU]]
 - [[Telemetry System]]
 - [[Harness]]
