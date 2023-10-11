@@ -1,21 +1,37 @@
-### Overview:
+## Overview
 
-2023 CAN Baud rate: 500kHz
+### 2024+ CAN Baud rates:
+- IC: 500kHz (Supports CAN FD, not sure if we'll use it though)
+- EV:
+  - 500kHz telemetry bus (connects VCU, telemetry, dashboard, AMS, cell taps)
+  - 250kHz Drive By Wire (DBW) bus (Connects only VCU, inverter, and telemetry)
+VCU will serve as a bridge to transmit any critical data from the DBW bus to the telemetry bus.
 
-How will we handle CAN IDs/frame formats?
-Header file?
-  * Simpler
-  * Harder to import into python script for visualization
-    * We have a CAN ID parser from 2022 dash
-    * Could do some sketchy quine wizardry?
-  *DBC converted to header?
-    * Supports lots of fancy scaling stuff
-    * Does the ECU support dbc files?
+### CAD Frames/IDs
+CAN IDs are defined in https://github.com/broncoracing/can-ids/tree/main
 
+This project should be included as a submodule in any firmware that uses CAN.
 
+CAN IDs are defined in `CAN_IDS.inc`.
+Example syntax:
 
+```
+FRAME(Arbitration ID, Frame Name, length in bytes);
+FIELD(Frame Name, Field Name, start bit, length, multiplier, divisor, offset, SIGNED/UNSIGNED);
 
-### Old CAN IDs:
+// Define a frame with ID 0xE0 (224 decimal), a name of "DASHBOARD_0", and a length of 4 bytes
+FRAME(0xE0, DASHBOARD_0, 4);
+// Define a field in the DASHBOARD_0 frame with the name "dial_0". It starts at bit 0, is 8 bits long, and has a multiplier and divisor of 1 and an offset of 0.
+FIELD(DASHBOARD_0, dial_0,  0, 8, 1, 1, 0, UNSIGNED);
+FIELD(DASHBOARD_0, dial_1,  8, 8, 1, 1, 0, UNSIGNED);
+FIELD(DASHBOARD_0, mcu_temperature, 16, 16, 1, 10, 0, SIGNED);
+```
+
+#
+
+Old (2023) CAN Baud rate: 500kHz
+
+### Old (2022) CAN IDs:
 CAN Baud rate: 250kHz
 
 ones and zeros talking to each other
