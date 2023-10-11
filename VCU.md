@@ -4,6 +4,9 @@ The VCU for the EV car has the following functions:
 - Handle vehicle state sequencing (startup sequence)
 - Perform vehicle control functions such as traction control
 
+## Microcontroller
+STM32G431
+
 ## Interfaces
 ### External
 - Power input
