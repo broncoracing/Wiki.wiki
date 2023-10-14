@@ -1,3 +1,7 @@
+## Git/Github
+### Cloning a project
+`git clone [ssh url from github repository page]`
+
 
 ## CubeMX toolchain
 
