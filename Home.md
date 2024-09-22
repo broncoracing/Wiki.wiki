@@ -4,6 +4,7 @@ Please see the sidebar to navigate throughout the different subsystems and modul
 - [[Shared Parts]]
 - [[Helpful Resources]]
 - [[Software Toolchain]]
+- [[Git Guide]]
 - [[CAN (WIP)]]
 - [[Wiring Harness]]
 ### Core Components:
