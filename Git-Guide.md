@@ -11,6 +11,7 @@ and follow the installation instructions. The default settings are mostly okay, 
 (If you're using Linux you probably already know what to do)
 
 The first time you set up git on a computer you'll also have to set up SSH keys for your computer. You can follow this guide to do that: 
+https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent?platform=windows
 # Downloading (Cloning) A Project
 Go to the GitHub page for the project and copy the SSH address to clone the project
 ![image](https://github.com/user-attachments/assets/ce8404e6-3d88-4448-b1f1-7776be231ea9)
