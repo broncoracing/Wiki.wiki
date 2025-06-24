@@ -19,9 +19,16 @@
 * Run DRC, check for violations
 * Check routing of key signals
 * Check for traces under sensitive or noisy components.
+* Place decoupling caps next to the appropriate component in PCB layout
+* Vertical and Horizontal signal routing on top vs bottom layer 
+* Spread tracks when there's open space to prevent cross-talk in high freq PCBs
+* Try to have at least one via per power pin, no need to connect power pins together
+  - Example of an exception to this: Output of a linear regulator to a capacitor (connect these)
+* Copper plane and multiple Heat sink vias on power outputs 
+* Shorter tracks/current paths are usually better
 * Look for traces/pads that can be susceptible to solder bridging.
-  * if two adjacent pins are connected, make the trace go out and back rather than
-* check for dead-end traces (unless there on purpose).
+  * if two adjacent pins are connected, make the trace go out and back rather than connected
+* Check for dead-end traces (unless there on purpose).
 * Make sure vias can handle high enough currents for high current traces.
 * Where possible, use power/ground planes.
   * Ground planes necessary under high speed traces
@@ -33,6 +40,8 @@
 * Board outline is appropriately sized/shaped
 * Proper mounting holes + clearance around holes
 * Mounting holes isolated or grounded?
+* Reasonable track widths for the current
+* Don't push the track width and spacing too close to manufacturer capability
 * Silkscreen labels for connectors/test points
 * Author/board name/revision/date (month only is fine) on silkscreen
 * Meme
