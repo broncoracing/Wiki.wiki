@@ -12,6 +12,8 @@ Use the STM32CubeMX toolchain when the highest performance of a microcontroller 
 * [VSCode](https://code.visualstudio.com/) (Recommended for build/debugger integration, you can use any text editor though)
 * [STM32 Plugin](https://marketplace.visualstudio.com/items?itemName=bmd.stm32-for-vscode) + the required dependencies
 
+[Guide for Installation on Windows 11](https://github.com/broncoracing/Wiki/wiki/Software-Installation-Guide-(Windows))
+
 ## CubeMX Project Setup
 * Create a new project from the firmware template: https://github.com/broncoracing/firmware-template
 * Open `firmware.ioc` in CubeMX
