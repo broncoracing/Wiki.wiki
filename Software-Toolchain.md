@@ -1,5 +1,3 @@
-A toolchain set of software tools used to develop software of which there are [several types](https://crosstool-ng.github.io/docs/toolchain-types/).
-
 ## Git/Github
 ### Cloning a project
 `git clone [ssh url from github repository page]`
